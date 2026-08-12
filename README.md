@@ -58,6 +58,8 @@ Chi tiết từng bước xem `README.md` và `SPEC_buoi_XX.md` bên trong mỗi
 - `rag.py` / `advanced_rag.py` ở buổi sau là **bản sao nguyên vẹn** từ buổi
   trước để mỗi buổi chạy độc lập được — không phải code trùng lặp do lỗi.
 - Mã nguồn gốc Buổi 05 (`ocr_thongtu.py`, `chunking.py`, `embedding.py`,
-  `streamlit_app.py`) được viết tại project `agribank-lab1/`; thư mục
-  `buoi_05/` ở đây chứa `convert_chunks.py` và đầu ra chuẩn hoá theo cấu
-  trúc mà Buổi 06 yêu cầu.
+  `streamlit_app.py`) được viết tại project `agribank-lab1/`, đã sao chép vào
+  `buoi_05/src/`. Các script này dùng đường dẫn tương đối `data/...` nên cần
+  chạy tại thư mục có sẵn `data/` — xem `buoi_05/README.md`.
+- File PDF gốc và bản OCR `thong_tu_markdown.md` không đưa lên repo; nội dung
+  đã nằm trong các file chunk JSON tại `buoi_05/output/chunks/`.
