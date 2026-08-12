@@ -1,0 +1,66 @@
+[
+  {
+    "chunk_id": "h1",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Điều 7. Cơ cấu lại thời hạn trả nợ. Khoản 1. Tổ chức tín dụng xem xét cơ cấu lại thời hạn trả nợ khi khách hàng gặp khó khăn trong việc trả nợ gốc và lãi đúng hạn."
+  },
+  {
+    "chunk_id": "h2",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 1,
+    "page_end": 2,
+    "text": "Điều 7. Khoản 2. Việc cơ cấu lại thời hạn trả nợ phải được thực hiện trên cơ sở đề nghị của khách hàng và đánh giá khả năng trả nợ sau khi cơ cấu lại."
+  },
+  {
+    "chunk_id": "h3",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 2,
+    "page_end": 2,
+    "text": "Khi người vay không thể thanh toán đúng hạn vì lý do bất khả kháng, ngân hàng có thể xem xét điều chỉnh lịch thanh toán phù hợp với dòng tiền thực tế của khách hàng."
+  },
+  {
+    "chunk_id": "h4",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 3,
+    "page_end": 3,
+    "text": "Điều 7 quy định về cơ cấu lại thời hạn trả nợ áp dụng cho mọi tổ chức tín dụng hoạt động tại Việt Nam, không phân biệt hình thức sở hữu."
+  },
+  {
+    "chunk_id": "s1",
+    "strategy": "semantic",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 4,
+    "page_end": 4,
+    "text": "Điều 9. Phân loại nợ. Khoản 1. Nợ được phân loại thành 5 nhóm theo mức độ rủi ro, từ Nhóm 1 là nợ đủ tiêu chuẩn đến Nhóm 5 là nợ có khả năng mất vốn."
+  },
+  {
+    "chunk_id": "s2",
+    "strategy": "semantic",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 4,
+    "page_end": 5,
+    "text": "Điều 10. Trích lập dự phòng rủi ro. Khoản 1. Tổ chức tín dụng phải trích lập dự phòng cụ thể và dự phòng chung theo tỷ lệ quy định tương ứng với từng nhóm nợ."
+  },
+  {
+    "chunk_id": "f1",
+    "strategy": "fixed-size",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 6,
+    "page_end": 6,
+    "text": "Điều 12. Khoản 3. Báo cáo định kỳ về chất lượng tín dụng phải được gửi cho cơ quan quản lý nhà nước theo đúng thời hạn quy định trong quy chế nội bộ."
+  },
+  {
+    "chunk_id": "h5",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 7,
+    "page_end": 7,
+    "text": "Phở bò là một món ăn truyền thống nổi tiếng của Việt Nam, thường được dùng vào bữa sáng với nước dùng ninh từ xương bò."
+  }
+]

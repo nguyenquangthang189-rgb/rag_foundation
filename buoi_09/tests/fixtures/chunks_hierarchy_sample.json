@@ -1,0 +1,75 @@
+[
+  {
+    "chunk_id": "hier_a_001",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Chương II. Điều 5. Khoản 1. Tổ chức tín dụng phải thẩm định hồ sơ vay vốn trước khi giải ngân."
+  },
+  {
+    "chunk_id": "hier_a_002",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 1,
+    "page_end": 2,
+    "text": "Điều 5. Khoản 2. Việc thẩm định phải căn cứ trên năng lực tài chính thực tế của khách hàng."
+  },
+  {
+    "chunk_id": "hier_a_003",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 2,
+    "page_end": 2,
+    "text": "Việc thực hiện phải tuân thủ đầy đủ nội dung đã nêu tại khoản 2 điều 5 ở trên, không được tùy tiện điều chỉnh."
+  },
+  {
+    "chunk_id": "hier_a_004",
+    "strategy": "hierarchical",
+    "source": "Quy che tin dung mo phong",
+    "page_start": 3,
+    "page_end": 3,
+    "text": "Điều 5. Cơ cấu lại thời hạn trả nợ. Khoản 3. Trường hợp đặc biệt do Tổng giám đốc quyết định.",
+    "structure": {"chapter": "II", "article": "6", "clause": "3"}
+  },
+  {
+    "chunk_id": "hier_b_002",
+    "strategy": "hierarchical",
+    "source": "Phu luc mon an",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Phở bò là một món ăn truyền thống nổi tiếng của Việt Nam, thường dùng vào bữa sáng."
+  },
+  {
+    "chunk_id": "hier_b_010",
+    "strategy": "hierarchical",
+    "source": "Phu luc mon an",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Nước dùng được ninh từ xương bò trong nhiều giờ để tạo vị ngọt tự nhiên."
+  },
+  {
+    "chunk_id": "hier_c_001",
+    "strategy": "hierarchical",
+    "source": "Quy che du phong rui ro",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Điều 9. Khoản 1. Nợ được phân loại thành 5 nhóm theo mức độ rủi ro tín dụng của khách hàng vay vốn tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  {
+    "chunk_id": "hier_c_002",
+    "strategy": "hierarchical",
+    "source": "Quy che du phong rui ro",
+    "page_start": 1,
+    "page_end": 2,
+    "text": "Điều 9. Khoản 2. Nhóm 1 là nợ đủ tiêu chuẩn, Nhóm 2 là nợ cần chú ý, Nhóm 3 là nợ dưới tiêu chuẩn, Nhóm 4 là nợ nghi ngờ, Nhóm 5 là nợ có khả năng mất vốn theo đánh giá định kỳ hàng quý."
+  },
+  {
+    "chunk_id": "hier_c_003",
+    "strategy": "hierarchical",
+    "source": "Quy che du phong rui ro",
+    "page_start": 2,
+    "page_end": 2,
+    "text": "Điều 9. Khoản 3. Tổ chức tín dụng phải rà soát, phân loại nợ tối thiểu mỗi quý một lần và báo cáo kết quả phân loại cho cơ quan quản lý nhà nước có thẩm quyền theo quy định hiện hành."
+  }
+]

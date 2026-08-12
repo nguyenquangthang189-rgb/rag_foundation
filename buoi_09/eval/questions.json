@@ -1,0 +1,37 @@
+[
+  {
+    "query_id": "Q01",
+    "question": "Điều 7 quy định như thế nào về cơ cấu lại thời hạn trả nợ?",
+    "relevant_chunk_ids": ["h1", "h2", "h4"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q02",
+    "question": "Khách hàng gặp khó khăn có thể được điều chỉnh kỳ hạn trả nợ ra sao?",
+    "relevant_chunk_ids": ["h1", "h3"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q03",
+    "question": "Điều 7, Khoản 2 nói về nội dung gì?",
+    "relevant_chunk_ids": ["h2"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q04",
+    "question": "Quy định nào áp dụng khi khách hàng không trả nợ đúng hạn?",
+    "relevant_chunk_ids": ["h1", "h3"],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q05",
+    "question": "Ngân hàng nào có lãi suất tiết kiệm cao nhất hôm nay?",
+    "relevant_chunk_ids": [],
+    "scope": "out_of_scope",
+    "needs_human_review": true
+  }
+]

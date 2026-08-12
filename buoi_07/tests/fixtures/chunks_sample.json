@@ -1,0 +1,42 @@
+[
+  {
+    "chunk_id": "h1",
+    "strategy": "hierarchical",
+    "source": "test_mau.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Điều 1. Đây là nội dung mô phỏng cho chunk hierarchical thứ nhất, nằm trọn trong một trang."
+  },
+  {
+    "chunk_id": "h2",
+    "strategy": "hierarchical",
+    "source": "test_mau.pdf",
+    "page_start": 2,
+    "page_end": 3,
+    "text": "Điều 2. Đây là nội dung mô phỏng cho chunk hierarchical thứ hai, trải dài qua nhiều trang liên tiếp."
+  },
+  {
+    "chunk_id": "h3",
+    "strategy": "hierarchical",
+    "source": "test_mau.pdf",
+    "page_start": 4,
+    "page_end": 4,
+    "text": "Điều 3. Đây là nội dung mô phỏng cho chunk hierarchical thứ ba, dùng để kiểm thử retrieval."
+  },
+  {
+    "chunk_id": "s1",
+    "strategy": "semantic",
+    "source": "test_mau.pdf",
+    "page_start": 5,
+    "page_end": 5,
+    "text": "Đây là một đoạn văn mô phỏng được chia theo chiến lược semantic, ngắt theo ranh giới đoạn văn."
+  },
+  {
+    "chunk_id": "f1",
+    "strategy": "fixed-size",
+    "source": "test_mau.pdf",
+    "page_start": 6,
+    "page_end": 6,
+    "text": "Đây là một đoạn văn mô phỏng được chia theo chiến lược fixed-size, cắt theo số ký tự cố định có overlap."
+  }
+]

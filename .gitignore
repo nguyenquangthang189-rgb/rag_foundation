@@ -1,0 +1,54 @@
+# ============================================
+# SECRETS — TUYỆT ĐỐI KHÔNG COMMIT
+# ============================================
+.env
+**/.env
+*.env
+!.env.example
+!**/.env.example
+
+# ============================================
+# Virtual environment (buoi_05/.venv ~1.5 GB)
+# ============================================
+.venv/
+**/.venv/
+venv/
+**/venv/
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+**/.pytest_cache/
+
+# ============================================
+# RAG artifacts — sinh lại được bằng lệnh index/prepare
+# ============================================
+storage/chroma/
+storage/hierarchy/
+storage/huggingface/
+**/storage/chroma/
+**/storage/hierarchy/
+**/storage/huggingface/
+chroma_db/
+**/chroma_db/
+.db
+**/.db
+*.sqlite
+*.sqlite3
+reports/*.json
+**/reports/*.json
+
+# ============================================
+# Streamlit / OS / IDE
+# ============================================
+.streamlit/
+**/.streamlit/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

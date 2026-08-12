@@ -1,0 +1,6 @@
+# Add project dependencies here
+# langchain
+# openai
+# streamlit
+# chromadb
+# python-dotenv
